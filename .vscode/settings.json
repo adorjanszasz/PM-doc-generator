@@ -1,0 +1,25 @@
+{
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.git": false
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.git": false
+  },
+  "editor.wordWrap": "on",
+  "markdown.preview.breaks": true,
+  "markdown.preview.linkify": true,
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false,
+    "editor.quickSuggestions": {
+      "comments": "on",
+      "strings": "on",
+      "other": "on"
+    }
+  },
+  "files.associations": {
+    "*.md": "markdown"
+  }
+}

@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Workspace files that might contain sensitive info
+rawnotes/*
+!rawnotes/.gitkeep
+drafts/*
+!drafts/.gitkeep
+research/*
+!research/.gitkeep
+jira-exports/*
+!jira-exports/.gitkeep
+
+# Keep example files
+!rawnotes/example-*.md
+!drafts/example-*.md
+
+# Personal context (contains company-specific info)
+context/pm-voice-samples.md
+context/company-guidelines.md
+context/jira-patterns.md
+context/jira-references/*
+context/Jira_template_*.xml
+
+# Keep template versions
+!context/pm-voice-samples.md
+!context/company-guidelines.md
+!context/jira-patterns.md
+!context/jira-references/README.md
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+*~
