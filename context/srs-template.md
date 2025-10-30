@@ -1,14 +1,8 @@
-<p align="center">
+# Product Requirements Document (PRD)
 
-<strong><h1>SAP Logistics Management - Warehousing</h1></strong>
+**[Product Name] - [Feature Name]**
 
-<strong><h2>~~~ Software Requirements Specification ~~~</h2></strong>
-
-<strong><h2> REPLACE: Development Topic </h2></strong>
-
-</p>
-
-Information Classification: SAP Internal
+Information Classification: Internal
 
 **Table of Contents**
 
@@ -16,204 +10,191 @@ Information Classification: SAP Internal
 - [2. General Information](#2-general-information)
   - [2.1 Stakeholders and Roles](#21-stakeholders-and-roles)
   - [2.2 References and Preceding Documents](#22-references-and-preceding-documents)
-  - [2.3 Miscellaneous / Disclaimer / Context Information](#23-miscellaneous--disclaimer--context-information)
 - [3. Business Context and Scope](#3-business-context-and-scope)
   - [3.1 Business Context](#31-business-context)
-  - [3.2 Viable Scope](#32-viable-scope)
+  - [3.2 Viable Scope (MVP)](#32-viable-scope-mvp)
   - [3.3 Extended Scope](#33-extended-scope)
-  - [3.4 Out-of-Scope / Future Scope](#34-out-of-scope--future-scope)
-- [4. Glossary and Terms](#4-glossary-and-terms)
+  - [3.4 Out-of-Scope / Future](#34-out-of-scope--future)
+- [4. Glossary](#4-glossary)
 - [5. Personas / Roles](#5-personas--roles)
-- [6. User Stories and Detailed Requirements](#6-user-stories-and-detailed-requirements)
-- [7. Non-Functional Requirements / Product Standards](#7-non-functional-requirements--product-standards)
+- [6. Requirements](#6-requirements)
+- [7. Non-Functional Requirements](#7-non-functional-requirements)
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+---
 
-> _**How to use this template**_ <br />
-> _The purpose of a specification document is_ <br />
->
-> 1. _specify the requirements for the target group,_ <br />
-> 2. _enable review of the key requirements,_ <br />
-> 3. _support alignment between stakeholders,_ <br />
-> 4. _also consider non-functional requirements where necessary._ <br />
->
-> _Consider these guidelines when using this template:_ <br />
->
-> - _Document only what is needed by reviewers and required for development of high quality software_ <br />
-> - _Less is better! Write short / concise and so that it is easy to understand. Focus on key requirements, not completeness (large documents are a waste and no one will read them!)_ <br />
-> - _Write for ease of understanding but don't waste time on unnecessary polishing._ <br />
-> - _A template is a template and not a form. Only fill what is needed and relevant._ <br />
-> <br />
->
-> _Remove all instructions when the respective (sub)chapter has been edited._<br />
-> <br />
-> _For the review guideline, see [Document Guideline - Document Creation & Review Process](https://github.tools.sap/ngl/guidelines/blob/main/document-guidelines/guideline-document-creation-review-process.md)_. <br />
-> <br />
+## How to Use This Template
 
-</details>
+**Purpose:**
+1. Specify requirements for stakeholders and development teams
+2. Enable review of key requirements
+3. Support alignment between all parties
+4. Document non-functional requirements
+
+**Guidelines:**
+- Document only what reviewers need and what's required for quality software
+- **Less is better** - write short, concise, easy to understand
+- Focus on key requirements, not completeness
+- This template is guidance, not a rigid form
+- Remove instruction blocks after completing each section
+
+---
 
 ## 1. Document Status
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
-
-> Maintain the version history of the document. The link to the version with which the PR review was started should always be linked to the version. Normally the first version should be the _For Review_ version and after the PR Review an _After Review_ version incl. link should be added. Details can be found in the [Document Guideline - Document Creation & Review Process](https://github.tools.sap/ngl/guidelines/blob/main/document-guidelines/guideline-document-creation-review-process.md). <br />
-> The _Remark_ column should also contain a summary of the changes that have been made in the version.
-</details>
-
 | Version | Date | Author | Remarks |
-| ------ | --- | ----- | ------ |
-| draft | date | forename surname (I/D number) | ... |
+| ------- | ---- | ------ | ------- |
+| draft | YYYY-MM-DD | [Your Name] | Initial draft |
+| for review | YYYY-MM-DD | [Your Name] | Ready for stakeholder review |
+| approved | YYYY-MM-DD | [Your Name] | Approved after review |
+
+---
 
 ## 2. General Information
 
 ### 2.1 Stakeholders and Roles
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
-
-> List all people who were involved in the creation of this document and who should be involved in the final review and sign off of this document. If you are not sure, discuss this with your PM(s) and architect and the colleagues involved. <br />
-
-</details>
-
 | Role | Name |
-| --- | --- |
-| Author(s) | forename surname (I/D number) |
-| Architect | |
-| Product Owner | |
-| Product Manager | |
-| UX Advocate | |
-| UA Developer | |
-| Quality Responsible | |
-| Support Representative | |
-| _other relevant roles_ | |
+| ---- | ---- |
+| Author(s) | [Name] |
+| Architect | [Name] |
+| Product Manager | [Name] |
 
 ### 2.2 References and Preceding Documents
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+| Document | Link / Location |
+| -------- | --------------- |
+| [Related PRD] | [Link] |
+| [User Research] | [Link] |
+| [Jira Epic] | [Link] |
 
-> In this table give a list of all documents that are input to the specification document. <br />
+### 2.3 Context / Disclaimer
 
-</details>
+**Living Document**: This specification may be updated as requirements evolve during development.
 
-| Document Type | Document Title + Version | Link |
-| ---------- | ------------------ | --- |
-| Sirius Project | _Name_ | _Link_ |
-| Architecture Design Document(s) | _Name_ | _Link_ |
-| Requirements Specification | _Name_ | _Link_ |
-| Glossary | _Name_ | _Link_ |
-| Design Project | _Name_ | _Link_ |
-| UI / UX Design Specification | _Name_ | _Link_ |
-| Backlog | _Name_ | _Link_ |
-| SAP Patents based on this work | _Name_ | _Link_ |
-| ... | | |
+**Scope**: This document covers [brief scope statement].
 
-### 2.3 Miscellaneous / Disclaimer / Context Information
-
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
-
-> List here everything that is important to understand the document - be it wording or clear scope delimitation for unambiguous expectation management. <br />
-
-</details>
+---
 
 ## 3. Business Context and Scope
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
-
-> Give a brief overview of the document / scope, i.e. of the rest of the document. A reader / reviewer should be able to decide from this overview if they need to read the rest. <br />
-> <br />
-> Specify the business context of the scope of this document. What is the background to the requirements? What are the underlying business processes? What specific customer or other requirements result in the scope described in this document? Use pictures or graphics if they are conducive to understanding the overall picture. <br />
-> <br />
-
-</details>
-
 ### 3.1 Business Context
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+**Problem Statement:**
+[Describe the problem this feature solves]
 
-> Provide an overview of the overall business process(es) that are enabled or improved by the requirements described in the document. Reference to related/previous developments, if available. Use pictures or graphics if they are conducive to understanding the overall picture.
-> <br />
+**Business Value:**
+[Why this matters to the business - revenue, retention, efficiency, etc.]
 
-</details>
+**Target Users:**
+[Who benefits from this feature]
 
-### 3.2 Viable Scope
+**Success Criteria:**
+- [Metric 1]: [Target]
+- [Metric 2]: [Target]
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+### 3.2 Viable Scope (MVP)
 
-> Provide an overview of the viable scope, i.e. make clear what the minimum is to realize the targeted business process(es).
-> <br />
+**What's included in the minimum viable product:**
 
-</details>
+- [Feature 1]: [Brief description]
+- [Feature 2]: [Brief description]
+- [Feature 3]: [Brief description]
+
+**Acceptance Criteria:**
+- [ ] [Criterion 1]
+- [ ] [Criterion 2]
+- [ ] [Criterion 3]
 
 ### 3.3 Extended Scope
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+**Nice-to-have features if capacity allows:**
 
-> Provide an overview of the extended scope, i.e. describe any requirements that are not mandatory for the initial realization of the targeted business process(es) but would be useful additions that should be implemented if capacity allows.
-> <br />
+- [Enhancement 1]: [Description]
+- [Enhancement 2]: [Description]
 
-</details>
+### 3.4 Out-of-Scope / Future
 
-### 3.4 Out-of-Scope / Future Scope
+**Explicitly not included (prevents scope creep):**
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+- [Out of scope 1]: [Why deferred]
+- [Out of scope 2]: [Why deferred]
 
-> Clarify what is out-of-scope or could be part of future versions. This helps readers to clearly define the intended scope.
-> <br />
+---
 
-</details>
+## 4. Glossary
 
-## 4. Glossary and Terms
+| Term | Definition |
+| ---- | ---------- |
+| [Term 1] | [Definition] |
+| [Term 2] | [Definition] |
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
-
-> In case you introduce new terms or terms unknown to an average SAP reader, use this chapter to list and explain them in a short and concise way. <br />
-> In the best case, the terms should all be found in our central glossary.
-
-</details>
-
-| Term | Abbreviation | Definition |
-| ---- | --------- | -------- |
-| _tbd_ | _tbd_ | _tbd_ |
-
-All terms that are introduced or used in connection with the scope described in this document can be found with a short definition in the [glossary](https://sap.sharepoint.com/teams/ERPDSCLogistics/Lists/Glossary/AllItems.aspx).
+---
 
 ## 5. Personas / Roles
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+### Persona 1: [Name]
+- **Role**: [Job title]
+- **Goals**: [What they want to achieve]
+- **Pain Points**: [Current challenges]
+- **How this feature helps**: [Benefit to them]
 
-> List the personas that are affected by the scope described in this document, i.e. are involved in the associated business processes. Refer to the roles defined for SAP Logistics Management, see [Personas page](personas.md).
+### Persona 2: [Name]
+- **Role**: [Job title]
+- **Goals**: [What they want to achieve]
+- **Pain Points**: [Current challenges]
+- **How this feature helps**: [Benefit to them]
 
-</details>
+---
 
-## 6. User Stories and Detailed Requirements
+## 6. Requirements
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+### 6.1 Overview
 
-> The document is only intended to provide an overview of the underlying business processes and the scope. The detailed requirements should only be maintained in our [central Jira](https://jira.tools.sap/secure/StructureBoard.jspa?s=16242#). <br />
-> This chapter shall provide an overview of the associated requirements and thus shall also serve as a starting point and navigation aid to the related requirements. Therefore, all important links to the corresponding Jira items should be listed here, such as to the corresponding portfolio epics, business process, themes and requirements. Make sure that it is clear where the specific user stories, including details, can be found.
+**Navigation to Detailed Requirements:**
+- Jira Epic: [Link]
 
-</details>
+### 6.2 High-Level Requirements
 
-## 7. Non-Functional Requirements / Product Standards
+#### Requirement 1: [Name]
+**User Story**: As a [user], I want [capability] so that [benefit]
 
-<details> <!-- TODO: Remove me -->
-<summary>Original instruction</summary>
+**Key Functionality:**
+- [Function 1]
+- [Function 2]
 
-> The details of the non-functional requirements can also be found in Jira and important aspects for associated business requirements should also be part of the corresponding Jira requirements. <br />
-> In this chapter, input can be collected for non-functional requirements related to the business processes / scope described in this document, for example information on performance KPIs or special aspects for operations or similar.
+**Dependencies**: [List dependencies]
 
-</details>
+**Jira Reference**: [Ticket ID]
 
-Analogous to the user stories, the non-functional requirement can be found in Jira. The corresponding theme is [Non-Functional Requirements & Product Standards](https://jira.tools.sap/browse/CLEDSCLOBNGL-18). The non-functional requirements and product standards that are particularly relevant to the business requirements described in this document are noted in the respective Jira requirements for the business requirements, see previous chapter.
+#### Requirement 2: [Name]
+[Same structure]
+
+---
+
+## 7. Non-Functional Requirements
+
+### 7.1 Performance
+- **Response Time**: [e.g., < 2 seconds]
+- **Throughput**: [e.g., handle 1000 requests/sec]
+- **Scalability**: [e.g., support 10x user growth]
+
+### 7.2 Security
+- [Security requirement 1]
+- [Security requirement 2]
+
+### 7.3 Reliability
+- **Availability**: [e.g., 99.9% uptime]
+- **Error Handling**: [Approach to errors]
+
+### 7.4 Usability
+- [Usability requirement 1]
+- [Usability requirement 2]
+
+### 7.5 Operations
+- [Monitoring requirements]
+- [Logging requirements]
+- [Deployment requirements]
+
+---
+
+**Document End**

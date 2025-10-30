@@ -33,23 +33,6 @@ Content: [Full article or key excerpts]
 Notes: [What makes this representative of your public voice]
 ```
 
-**Publications:**
-
-Platform: LinkedIn Post
-Link: https://www.linkedin.com/posts/adorjan-szasz_whats-new-in-sap-logistics-management-activity-7384872849020358656-qp62?utm_source=share&utm_medium=member_desktop&rcm=ACoAAA3-KDIBGJ1Kb4nqJnCqM0ynDWSVmTkR3k8
-
-Platform: LinkedIn Post
-Link: https://www.linkedin.com/posts/adorjan-szasz_sap-logistics-ai-activity-7381951333739884544-SaNq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAA3-KDIBGJ1Kb4nqJnCqM0ynDWSVmTkR3k8
-
-Platform: SAP Community Blog
-Title: What's New in SAP Logistics Management
-Link: https://community.sap.com/t5/supply-chain-management-blog-posts-by-sap/what-s-new-in-sap-logistics-management/ba-p/14244990
-
-Platform: SAP Community Blog
-Title: What's New in SAP Logistics Management
-Link: https://community.sap.com/t5/supply-chain-management-blog-posts-by-sap/what-s-new-in-sap-logistics-management/ba-p/14239296
-Notes: My entry is only one paragraph from here: "Deletion of Empty Shipping Handling Units"
-
 ---
 
 ## Category 3: Jira / Technical Requirements Voice

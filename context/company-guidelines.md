@@ -10,19 +10,19 @@ Fill in the sections below with your company's specific guidelines. This ensures
 
 ## Product Naming Conventions
 
-**Product Name**: SAP Logistics Management
+**Product Name**: [Your Product Name]
 
 **Acceptable Variations**:
-- LGM
-- SAP LGM
+- [Abbreviation 1]
+- [Abbreviation 2]
 
 **Incorrect Usage** (to avoid):
-- LogMan
+- [Common misspellings or wrong names to avoid]
 
 **Sub-Product Naming**:
-- Packing Work Center
-- Handling Units
-- Warehousing
+- [Sub-product 1]
+- [Sub-product 2]
+- [Sub-product 3]
 
 ---
 
@@ -43,11 +43,11 @@ Fill in the sections below with your company's specific guidelines. This ensures
 ## Writing Style Guidelines
 
 **Preferred Style**:
-- [X] Active voice
-- [X] Present tense
-- [X] Oxford comma: No
-- [X] Contractions: Acceptable
-- [X] Emojis: Acceptable in LinkedIn posts
+- [ ] Active voice
+- [ ] Present tense
+- [ ] Oxford comma: No
+- [ ] Contractions: Acceptable
+- [ ] Emojis: Acceptable in LinkedIn posts
 
 **Sentence Structure**:
 - Maximum sentence length: [e.g., ~25 words]
@@ -74,7 +74,7 @@ Fill in the sections below with your company's specific guidelines. This ensures
 
 **Classification Labels**:
 - [ ] Public
-- [X] Internal
+- [ ] Internal
 - [ ] Confidential
 - [ ] Restricted
 
@@ -101,11 +101,13 @@ Fill in the sections below with your company's specific guidelines. This ensures
 ## Links and References
 
 **Internal Resources**:
-- SRS docs: `/Users/I539916/Documents/GitHub/scope`
-- Architecture Docs: `/Users/I539916/Documents/GitHub/architecture`
+- SRS docs: [Path to your SRS documentation]
+- Architecture Docs: [Path to your architecture documentation]
 
 **External Resources**:
-- [External Product documentation](https://help.sap.com/docs/SAP_LOGISTICS_MANAGEMENT?locale=en-US)
+- [Product documentation URL]
+- [Developer portal URL]
+- [API reference URL]
 
 ---
 

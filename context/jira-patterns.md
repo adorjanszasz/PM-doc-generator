@@ -9,7 +9,7 @@ This file documents your company's specific Jira patterns and conventions.
 - Business Deliverable
   └── Portfolio Epic
       └── Requirement
-          └── Team epic
+          └── User Story
               └── Backlog item
 ```
 
@@ -28,8 +28,8 @@ This file documents your company's specific Jira patterns and conventions.
 
 Document your company's label conventions:
 
-**Team Labels**: Nebula
-**Component Labels**: CROSS-Packing, CROSS-HU, WMS-Internal
+**Team Labels**: [Your team names]
+**Component Labels**: [Your component labels]
 
 ## Story Point Scale
 
